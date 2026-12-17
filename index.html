@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerConnect</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100"></body>
+        <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">CareerConnect</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/jobs.html">Jobs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a href="pages/login.html" class="btn btn-outline-primary">Login</a>
+                    <a href="pages/signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ===== 1. Hero ===== -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center g-4">
+
+      <!-- Left: text -->
+      <div class="col-lg-7">
+        <span class="hero-badge">Build Your Future With CareerConnect</span>
+
+        <h1 class="hero-title mt-4">
+          Find Jobs, Build Skills,<br>
+          <span class="text-primary">Grow Your Career</span>
+        </h1>
+
+        <p class="hero-text mt-3">
+          Explore job opportunities and industry-ready courses to take the next step in your career.
+        </p>
+
+        <form class="hero-search d-flex mt-4" action="pages/jobs.html">
+          <input type="search" name="q" class="form-control border-0 shadow-none"
+            placeholder="Search jobs, courses or skills...">
+          <button type="submit" class="btn btn-primary px-3">Search</button>
+        </form>
+
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="pages/jobs.html" class="btn btn-primary hero-btn">Browse Jobs</a>
+          <a href="pages/courses.html" class="btn btn-outline-primary hero-btn">Explore Courses</a>
+        </div>
+      </div>
+
+      <!-- Right: image -->
+      <div class="col-lg-5 text-center">
+        <img src="images/hero-student.png" alt="Student holding a laptop" class="img-fluid hero-img">
+      </div>
+
+    </div>
+  </div>
+</section>
+        <!-- ===== 2. Stats ===== -->
+        <section class="stats bg-white border-bottom">
+            <div class="container">
+                <div class="row text-center g-4">
+                    <div class="col-6 col-md-3">
+                        <h2 class="stat-number">10,000+</h2>
+                        <p class="stat-label">Students</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2 class="stat-number">500+</h2>
+                        <p class="stat-label">Hiring Partners</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2 class="stat-number">250+</h2>
+                        <p class="stat-label">Industry Courses</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2 class="stat-number">95%</h2>
+                        <p class="stat-label">Placement Success</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== END Stats ===== -->
+
+    </section>       
+
+        <!-- ===== 3. Featured Jobs ===== -->
+    <section class="section">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <p class="section-label">Career Opportunities</p>
+                <h2 class="section-title">Featured Jobs</h2>
+                <p class="section-subtitle">Explore the latest opportunities from leading companies.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Job 1 -->
+                <div class="col-md-4">
+                    <div class="card job-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="company-logo">TN</div>
+                                <span class="badge rounded-pill job-badge">Full Time</span>
+                            </div>
+                            <h5 class="fw-bold mb-1">Frontend Developer</h5>
+                            <p class="text-secondary mb-3">TechNova Solutions</p>
+                            <p class="job-meta">📍 Hyderabad</p>
+                            <p class="job-meta">💰 &#8377;5–8 LPA</p>
+                            <hr>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-secondary">2 days ago</small>
+                                    <a href="pages/job-details.html" class="btn btn-outline-primary btn-sm fw-semibold">View Job</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+             
+                    <!-- Job 2 -->
+                    <div class="col-md-4">
+                        <div class="card job-card h-100">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-3">
+                                    <div class="company-logo">DS</div>
+                                    <span class="badge rounded-pill job-badge">Full Time</span>
+                                </div>
+                                <h5 class="fw-bold mb-1">Python Developer</h5>
+                                <p class="text-secondary mb-3">DataSoft Technologies</p>
+                                <p class="job-meta">📍 Bengaluru</p>
+                                <p class="job-meta">💰 &#8377;6–10 LPA</p>
+                                <hr>
+                                 <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-secondary">4 days ago</small>
+                                    <a href="pages/job-details-python.html" class="btn btn-outline-primary btn-sm fw-semibold">View Job</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+           
+                    
+                    <!-- Job 3 -->
+                    <div class="col-md-4">
+                        <div class="card job-card h-100">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-3">
+                                    <div class="company-logo">CL</div>
+                                    <span class="badge rounded-pill job-badge">Full Time</span>
+                                </div>
+                                <h5 class="fw-bold mb-1">UI/UX Designer</h5>
+                                <p class="text-secondary mb-3">CreativeLabs</p>
+                                <p class="job-meta">📍 Pune</p>
+                                <p class="job-meta">💰 &#8377;4–7 LPA</p>
+                                <hr>
+                                 <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-secondary">1 week ago</small>
+                                  <a href="pages/job-details-uiux.html" class="btn btn-outline-primary btn-sm fw-semibold">View Job</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Feature Jobs -->
+              
+         <div class="text-center mt-5">
+                <a href="pages/jobs.html" class="btn btn-primary">View All Jobs</a>
+        </div>
+
+    </section>
+     
+        <!-- ===== 4. Featured Courses ===== -->
+        <section class="section bg-white">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <p class="section-label">Learn &amp; Grow</p>
+                    <h2 class="section-title">Featured Courses</h2>
+                    <p class="section-subtitle">Build industry-ready skills with practical courses designed for your career.</p>
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Course 1 -->
+                    <div class="col-md-4">
+                        <div class="card course-card h-100">
+                            <img src="images/fullstack-course.jpeg" alt="Full Stack Web Development course" class="card-img-top course-img">
+                            <div class="card-body">
+                                <p class="course-category">Web Development</p>
+                                <h5 class="fw-bold">Full Stack Web Development</h5>
+                                <p class="text-secondary small">Learn HTML, CSS, JavaScript, Bootstrap and backend development.</p>
+                                <div class="d-flex justify-content-between small text-secondary">
+                                    <span>⭐ 4.8</span>
+                                    <span>12 Weeks</span>
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="course-price">&#8377;12,999</span>
+                                    <a href="pages/course-details.html" class="btn btn-primary">View Course</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 2 -->
+                    <div class="col-md-4">
+                        <div class="card course-card h-100">
+                            <img src="images/python-course (2).jpg" alt="Python Programming course" class="card-img-top course-img">
+                            <div class="card-body">
+                                <p class="course-category">Programming</p>
+                                <h5 class="fw-bold">Python Programming</h5>
+                                <p class="text-secondary small">Master Python fundamentals, OOP, APIs and real-world projects.</p>
+                                <div class="d-flex justify-content-between small text-secondary">
+                                    <span>⭐ 4.9</span>
+                                    <span>10 Weeks</span>
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="course-price">&#8377;9,999</span>
+                                    <a href="pages/course-details.html" class="btn btn-primary">View Course</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 3 -->
+                    <div class="col-md-4">
+                        <div class="card course-card h-100">
+                            <img src="images/uiux.jpeg" alt="UI/UX Design course" class="card-img-top course-img">
+                            <div class="card-body">
+                                <p class="course-category">Design</p>
+                                <h5 class="fw-bold">UI/UX Design</h5>
+                                <p class="text-secondary small">Learn user research, wireframes, prototypes and modern UI design.</p>
+                                <div class="d-flex justify-content-between small text-secondary">
+                                    <span>⭐ 4.7</span>
+                                    <span>8 Weeks</span>
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="course-price">&#8377;7,999</span>
+                                    <a href="pages/course-details.html" class="btn btn-primary">View Course</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="pages/courses.html" class="btn btn-outline-primary">View All Courses</a>
+                </div>
+
+            </div>
+        </section>
+        <!-- ===== END Featured Courses ===== -->
+
+        <!-- NEXT SECTION GOES HERE -->
+
+                <!-- ===== 6. How CareerConnect Works ===== -->
+        <section class="section bg-white">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <p class="section-label">Simple Process</p>
+                    <h2 class="section-title">How CareerConnect Works</h2>
+                    <p class="section-subtitle">Find opportunities, build your skills, and take the next step in your career.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="step-card h-100">
+                            <span class="step-number">01</span>
+                            <div class="step-icon">🔍</div>
+                            <h5 class="fw-bold">Search</h5>
+                            <p class="text-secondary mb-0">Explore jobs and courses based on your skills, interests and career goals.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card h-100">
+                            <span class="step-number">02</span>
+                            <div class="step-icon">📝</div>
+                            <h5 class="fw-bold">Apply or Enroll</h5>
+                            <p class="text-secondary mb-0">Apply for jobs or enroll in courses that match your career requirements.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card h-100">
+                            <span class="step-number">03</span>
+                            <div class="step-icon">🚀</div>
+                            <h5 class="fw-bold">Grow</h5>
+                            <p class="text-secondary mb-0">Build practical skills, gain experience and move closer to your career goals.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- ===== END How It Works ===== -->
+
+        <!-- NEXT SECTION GOES HERE -->
+      
+    </main>
+
+  
+
+                <!-- ===== 5. Why CareerConnect ===== -->
+        <section class="section bg-soft">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <p class="section-label">Why CareerConnect</p>
+                    <h2 class="section-title">Everything You Need to Grow</h2>
+                    <p class="section-subtitle">Connect with opportunities, develop your skills, and take control of your career journey.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="feature-icon">🎯</div>
+                        <h3 class="feature-title">Career Focused</h3>
+                        <p>Discover opportunities and learning resources designed around your career goals.</p>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="feature-icon">💼</div>
+                        <h3 class="feature-title">Job Opportunities</h3>
+                        <p>Explore relevant jobs from companies looking for skilled professionals.</p>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="feature-icon">📚</div>
+                        <h3 class="feature-title">Industry Skills</h3>
+                        <p>Learn practical skills through industry-focused courses and projects.</p>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="feature-icon">🚀</div>
+                        <h3 class="feature-title">Career Growth</h3>
+                        <p>Build confidence, gain skills and move closer to your career goals.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+     <!-- Footer starts -->
+        <footer class="site-footer pt-5 pb-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="fw-bold mb-1">CareerConnect</h5>
+                    <p class="footer-tagline mb-0">Find jobs. Build skills. Grow your career.</p>
+                </div>
+                <div class="col-md-6">
+                    <ul class="nav justify-content-md-end">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pages/jobs.html">Jobs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pages/courses.html">Courses</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pages/about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-line">
+            <p class="text-center small footer-tagline mb-0">&copy; 2026 CareerConnect. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    
+    
+</body>
+</html>

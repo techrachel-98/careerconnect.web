@@ -1,0 +1,267 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #172033;
+  background-color: #f8fafc;
+}
+
+.navbar-brand { font-size: 1.4rem; }
+.navbar .nav-link { color: #1f2937; }
+.navbar .nav-link:hover { color: #0d6efd; }
+.navbar .nav-link.active { font-weight: 700; color: #000; }
+
+.site-footer { background-color: #0f172a; color: #ffffff; }
+.site-footer .footer-tagline { color: #cbd5e1; }
+.site-footer .nav-link { color: #ffffff; padding: 0.25rem 0.6rem; }
+.site-footer .nav-link:hover { color: #93c5fd; }
+.footer-line { border-color: #334155; opacity: 1; }
+
+/* 5. Home: Hero (Lesson 2) */
+.hero {
+  background: linear-gradient(135deg, #eef4ff 0%, #f8fafc 100%); /* light blue fading to grey */
+  padding: 80px 0;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: #e0ecff;
+  color: #0b5ed7;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.45rem 1rem;
+  border-radius: 50rem;      /* fully rounded "pill" */
+}
+
+.hero-title {
+  font-size: 3.25rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #172033;
+}
+
+.hero-text {
+  color: #64748b;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 500px;          /* stops the paragraph getting too wide */
+}
+
+.hero-search {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 0.4rem;
+  max-width: 540px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.hero-btn {
+  font-weight: 700;
+  padding: 0.7rem 1.3rem;
+}
+
+.hero-img {
+  border-radius: 1rem;
+}
+
+/* 6. Home: Stats (Lesson 2) */
+.stats { padding: 48px 0; }
+
+.stat-number {
+  color: #0d6efd;
+  font-weight: 800;
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  color: #64748b;
+  margin-bottom: 0;
+}
+
+/* 7. Phones: make the hero smaller */
+@media (max-width: 576px) {
+  .hero { padding: 48px 0; }
+  .hero-title { font-size: 2.3rem; }
+}
+
+/* Job cards */
+.job-card {
+  border: 1px solid #e9eef5;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+.job-card .card-body {
+  padding: 1.5rem;
+}
+
+.company-logo {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;       /* centres the letters up and down */
+  justify-content: center;   /* centres the letters left and right */
+  background-color: #e7f1ff;
+  color: #0d6efd;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 10px;
+}
+
+.job-info {
+  margin-bottom: 0.75rem;
+}
+
+/* Shared section styles */
+.section {
+  padding: 80px 0;
+}
+
+.section-label {
+  color: #0d6efd;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 2.25rem;
+  color: #172033;
+}
+
+.section-subtitle {
+  color: #64748b;
+  margin-bottom: 0;
+}
+
+.bg-soft {
+  background-color: #f3f6fb;
+}
+
+/* Job cards */
+.job-card {
+  border: 1px solid #e9eef5;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+.job-card .card-body {
+  padding: 1.5rem;
+}
+
+.company-logo {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e7f1ff;
+  color: #0d6efd;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 10px;
+}
+
+.job-badge {
+  background-color: #e6f6ee;
+  color: #198754;
+  font-weight: 600;
+  padding: 0.45em 0.8em;
+}
+
+.job-meta {
+  color: #475569;
+  margin-bottom: 0.5rem;
+}
+
+/* Home: Stats */
+.stats {
+  padding: 48px 0;
+}
+
+.stat-number {
+  color: #0d6efd;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  color: #64748b;
+  margin-bottom: 0;
+}
+
+/* Course cards */
+.course-card {
+  border: 1px solid #e9eef5;
+  border-radius: 12px;
+  overflow: hidden;          /* keeps the image inside the rounded corners */
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+.course-card .card-body {
+  padding: 1.5rem;
+}
+
+.course-img {
+  aspect-ratio: 1 / 1;       /* square, like the video's banners */
+  object-fit: cover;         /* fills the square without stretching */
+}
+
+.course-category {
+  color: #0d6efd;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
+
+.course-price {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+/* Why CareerConnect */
+.feature-icon {
+  font-size: 4rem;
+  margin-bottom: 0.25rem;
+}
+
+.feature-title {
+  font-size: 1.6rem;
+  font-weight: 400;          /* normal weight, not bold, like the video */
+  margin-bottom: 0.75rem;
+}
+
+/* How it works */
+.step-card {
+  position: relative;        /* lets the number sit in the corner */
+  background-color: #f8faff;
+  border: 1px solid #e9eef5;
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.step-number {
+  position: absolute;        /* placed relative to the card */
+  top: 1rem;
+  right: 1.25rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e2e8f5;            /* very faint, like a watermark */
+}
+
+.step-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1.25rem;    /* auto left and right = centred */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  background-color: #eef2ff;
+  border-radius: 50%;        /* turns the square into a circle */
+}
+
+
