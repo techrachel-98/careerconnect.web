@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | CareerConnect</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="../index.html">CareerConnect</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="jobs.html">Jobs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a href="login.html" class="btn btn-outline-primary">Login</a>
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Page content ===== -->
+          <main class="flex-grow-1">
+        <section class="py-5">
+            <div class="container">
+
+                <!-- 1. Page header -->
+                <div class="text-center mb-5">
+                    <p class="section-label">Get In Touch</p>
+                    <h1 class="section-title">Contact Us</h1>
+                    <p class="section-subtitle">Have a question? We are here to help you.</p>
+                </div>
+
+                <!-- 2. Two cards -->
+                <div class="row g-4">
+
+                    <!-- Left: contact information -->
+                    <div class="col-md-5">
+                        <div class="card job-card h-100">
+                            <div class="card-body">
+                                <h5 class="fw-bold mb-4">Contact Information</h5>
+
+                                <h5 class="mb-1">Email</h5>
+                                <p class="mb-4">support@careerconnect.com</p>
+
+                                <h5 class="mb-1">Phone</h5>
+                                <p class="mb-4">+91 90900 23232</p>
+
+                                <h5 class="mb-1">Location</h5>
+                                <p class="mb-0">Hyderabad, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: message form -->
+                    <div class="col-md-7">
+                        <div class="card job-card h-100">
+                            <div class="card-body">
+                                <h5 class="fw-bold mb-4">Send Us a Message</h5>
+
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="name" class="form-label">Name</label>
+                                        <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Email</label>
+                                        <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="subject" class="form-label">Subject</label>
+                                        <input type="text" id="subject" class="form-control" placeholder="Enter subject" required>
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <label for="message" class="form-label">Message</label>
+                                        <textarea id="message" class="form-control" rows="5" placeholder="Enter your message" required></textarea>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-primary">Send Message</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer py-4 text-center">
+        <div class="container">
+            <h5 class="fw-bold mb-1">CareerConnect</h5>
+            <p class="footer-tagline mb-3">Find jobs. Build skills. Grow your career.</p>
+            <p class="small footer-tagline mb-0">&copy; 2026 CareerConnect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

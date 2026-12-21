@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrollment | CareerConnect</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="../index.html">CareerConnect</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="jobs.html">Jobs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a href="login.html" class="btn btn-outline-primary">Login</a>
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Page content ===== -->
+            <main class="flex-grow-1">
+        <section class="py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+
+                        <div class="card job-card">
+                            <div class="card-body">
+
+                                <h1 class="mb-1">Enroll in Python Programming</h1>
+                                <p class="text-secondary small">Course Fee: &#8377;9,999</p>
+                                <hr>
+
+                                <form action="dashboard.html">
+
+                                    <div class="mb-3">
+                                        <label for="fullName" class="form-label">Full Name</label>
+                                        <input type="text" id="fullName" class="form-control" placeholder="Enter your name" required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Email</label>
+                                        <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="education" class="form-label">Education</label>
+                                        <input type="text" id="education" class="form-control" placeholder="Enter your qualification" required>
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <label for="learningMode" class="form-label">Learning Mode</label>
+                                        <select id="learningMode" class="form-select" required>
+                                            <option value="">Select Mode</option>
+                                            <option>Online</option>
+                                            <option>Offline</option>
+                                            <option>Hybrid</option>
+                                        </select>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-primary">Enroll Now</button>
+
+                                </form>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+                   
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer py-4 text-center">
+        <div class="container">
+            <h5 class="fw-bold mb-1">CareerConnect</h5>
+            <p class="footer-tagline mb-3">Find jobs. Build skills. Grow your career.</p>
+            <p class="small footer-tagline mb-0">&copy; 2026 CareerConnect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
